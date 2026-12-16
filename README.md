@@ -31,6 +31,7 @@ A coding platform that can learn more and acknowledge us
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/Madhesh4/Leetcode/tree/master/0049-group-anagrams) |
+| [0058-length-of-last-word](https://github.com/Madhesh4/Leetcode/tree/master/0058-length-of-last-word) |
 ## Sorting
 |  |
 | ------- |
