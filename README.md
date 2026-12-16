@@ -14,6 +14,7 @@ A coding platform that can learn more and acknowledge us
 ## Math
 |  |
 | ------- |
+| [0009-palindrome-number](https://github.com/Madhesh4/Leetcode/tree/master/0009-palindrome-number) |
 | [0048-rotate-image](https://github.com/Madhesh4/Leetcode/tree/master/0048-rotate-image) |
 | [0050-powx-n](https://github.com/Madhesh4/Leetcode/tree/master/0050-powx-n) |
 | [0342-power-of-four](https://github.com/Madhesh4/Leetcode/tree/master/0342-power-of-four) |
